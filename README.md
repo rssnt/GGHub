@@ -4,6 +4,16 @@ O **GGHub** é uma aplicação web Full Stack desenvolvida para descoberta, orga
 
 O sistema consome dados da API pública **FreeToGame** e permite que usuários cadastrados pesquisem jogos, visualizem informações detalhadas, adicionem jogos aos favoritos e registrem avaliações pessoais.
 
+## Projeto publicado
+
+A aplicação está disponível online nos seguintes endereços:
+
+- **Frontend:** https://gghub-frontend.onrender.com
+- **Backend:** https://gghub-backend.onrender.com/api/
+- **Repositório:** https://github.com/rssnt/GGHub
+
+> Como os serviços utilizam o plano gratuito do Render, o primeiro acesso pode levar alguns segundos enquanto o servidor é iniciado.
+
 ## Funcionalidades
 
 - Cadastro de usuários
